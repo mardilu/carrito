@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="icon" href="icono.png" type="image/png">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Librería Online</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <a href="carrito.html" class="logo">Librería Online</a>
+
+        <div class="busqueda">
+            <input type="text" id="buscador" placeholder="Buscar producto...">
+            <button id="btnBuscar" class="buscar-btn">Buscar</button>
+        </div>
+
+        <button id="btnCarrito" class="carrito-btn">
+            🛒 Carrito (<span id="contador">0</span>)
+        </button>
+    </nav>
+
+    <!-- PRODUCTOS -->
+    <section class="contenedor-productos" id="listaProductos">
+
+        <div class="producto">
+            <img src="cuaderno.jpg" alt="Cuaderno">
+            <h3>Cuaderno Rayado</h3>
+            <p class="precio">$500</p>
+            <button class="agregar-carrito" data-nombre="Cuaderno Rayado" data-precio="2000">Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+            <img src="lapicera.jpg" alt="Lapicera">
+            <h3>Lapicera Azul</h3>
+            <p class="precio">$150</p>
+            <button class="agregar-carrito" data-nombre="Lapicera Azul" data-precio="200">Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+            <img src="resaltadores.jpg" alt="Resaltadores">
+            <h3>Set de Resaltadores</h3>
+            <p class="precio">$800</p>
+            <button class="agregar-carrito" data-nombre="Set de Resaltadores" data-precio="3000">Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+            <img src="regla.jpg" alt="Regla">
+            <h3>Regla 20cm</h3>
+            <p class="precio">$100</p>
+            <button class="agregar-carrito" data-nombre="Regla 20cm" data-precio="500">Agregar al carrito</button>
+        </div>
+
+    </section>
+
+    <!-- MODAL DEL CARRITO -->
+    <div id="modalCarrito" class="modal oculto">
+        <div class="modal-contenido">
+            <span id="cerrarModal" class="cerrar">&times;</span>
+            <h2>Carrito de compras</h2>
+            <ul id="listaCarrito"></ul>
+            <p class="total">Total: $<span id="total">0</span></p>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>📧 Email: libreriaonline@gmail.com</p>
+        <p>📸 Instagram: @libreriaonlineok</p>
+        <p>📱 WhatsApp: +54 11 2345-6789</p>
+    </footer>
+
+    <script src="java.js"></script>
+</body>
+</html>
